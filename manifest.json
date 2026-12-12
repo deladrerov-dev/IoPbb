@@ -1,0 +1,9 @@
+{
+  "name": "STANDOFF 2",
+  "short_name": "STANDOFF 2",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0d0e11",
+  "theme_color": "#0d0e11"
+}
